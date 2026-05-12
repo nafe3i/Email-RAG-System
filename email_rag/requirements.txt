@@ -1,0 +1,15 @@
+# ============================================================
+#  requirements.txt
+# ============================================================
+
+# Base vectorielle
+chromadb>=0.5.0
+
+# Gmail API
+google-auth>=2.28.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.120.0
+
+# HTTP (appels Ollama)
+requests>=2.31.0
