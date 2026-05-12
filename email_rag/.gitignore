@@ -1,0 +1,6 @@
+# email_rag
+credentials/credentials.json
+credentials/token.json
+data/chroma_db/
+__pycache__/
+venv/
